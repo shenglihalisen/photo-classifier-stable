@@ -12,7 +12,7 @@
 
 [![Go](https://img.shields.io/badge/Go-1.24+-00ADD8?logo=go&logoColor=white)](https://go.dev)
 [![Platform](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)]()
-[![License](https://img.shields.io/badge/license-MIT-blue)]()
+[![License](https://img.shields.io/badge/License-GPLNC--1.0-blue)]()
 
 </div>
 
@@ -163,7 +163,7 @@ photo-classifier-stable/
 
 ## 10. 许可证
 
-MIT，见 [LICENSE](./LICENSE)。第三方：`golang.org/x/image`（BSD-3-Clause）、`go-webview2`（MIT）、OpenCV `haarcascade_frontalface_alt2.xml`（Apache-2.0）。
+GPLNC-1.0（GPL-3.0 + No-Claude），见 [LICENSE](./LICENSE)。第三方：`golang.org/x/image`（BSD-3-Clause）、`go-webview2`（MIT）、OpenCV `haarcascade_frontalface_alt2.xml`（Apache-2.0）。
 
 ## 11. 界面截图 / Screenshots
 
@@ -306,6 +306,6 @@ photo-classifier-stable/
 
 ## 10. License
 
-MIT — see [LICENSE](./LICENSE). Third-party: `golang.org/x/image` (BSD-3-Clause), `go-webview2` (MIT), OpenCV Haar cascade (Apache-2.0).
+GPLNC-1.0 (GPL-3.0 + No-Claude) — see [LICENSE](./LICENSE). Third-party: `golang.org/x/image` (BSD-3-Clause), `go-webview2` (MIT), OpenCV Haar cascade (Apache-2.0).
 
 Screenshots are in **§11 界面截图 / Screenshots** above (Chinese section).
